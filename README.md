@@ -1,6 +1,6 @@
 # Relay-Unity-Orchestrator
 
-**项目源码已转为私有。** 此页面保留原项目链接，方便从旧版简历访问。
+因已接入内部游戏研发产线，源码转为私有维护；通用开源 Agent 运行时请访问 Summon Bot。
 
 Unity 工程任务与 Git 工作区编排。
 
